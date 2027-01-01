@@ -59,3 +59,16 @@ class TestAgent(unittest.TestCase):
             self.assertEqual(optional_llm_summary(r),r.recommendation)
             request.assert_not_called()
 if __name__=="__main__":unittest.main(verbosity=2)
+
+class RetrievalEdgeCases(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.agent = LogTriageAgent()
+    def test_empty_query(self):
+        self.assertEqual(self.agent.retrieve("  "), [])
+    def test_zero_k(self):
+        self.assertEqual(self.agent.retrieve("login", 0), [])
+    def test_negative_k(self):
+        with self.assertRaises(ValueError): self.agent.retrieve("login", -1)
+    def test_large_k(self):
+        self.assertEqual(len(self.agent.retrieve("login", 100)), len(RUNBOOKS))

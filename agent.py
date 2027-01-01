@@ -70,6 +70,10 @@ class LogTriageAgent:
         return str(self.classifier.classes_[i]), float(probabilities[i])
 
     def retrieve(self, text, top_k=3):
+        if type(top_k) is not int or top_k < 0:
+            raise ValueError("top_k must be a nonnegative integer")
+        if not top_k or not isinstance(text, str) or not text.strip():
+            return []
         vector = np.ascontiguousarray(self.retrieval_vectorizer.transform([normalize(text)]).toarray(),dtype=np.float32)
         if self.index is not None:
             values, idx = self.index.search(vector, min(top_k, len(self.ids)))

@@ -33,7 +33,7 @@ The strict environment flag requires both FAISS and LangChain, rather than treat
 | `recorded_metrics.json`, `recorded_predictions.json` | December 2026 full-pipeline synthetic evaluation; 155/160 classifications correct, retrieval recall@3 160/160 |
 | `recorded_tests.txt`, `recorded_server_smoke.json` | Historical automated tests and local server check |
 | `current_fallback_evaluation.txt`, `current_fallback_tests.txt` | Separate fallback implementation results |
-| `triage.py`, `test_triage.py`, `evaluation.json`, `PROJECT.md`, `TEST_RESULTS.txt` | Earlier smaller reconstruction; not the full-pipeline benchmark |
+| `triage.py`, `test_triage.py`, `evaluation.json`, `PROJECT.md`, `TEST_RESULTS.txt` | Earlier smaller reconstruction, preserved in [legacy/](legacy/); not the full-pipeline benchmark |
 
 The [January 2027 strict CI run](https://github.com/varunburma01/security-ai-triage-system/actions/runs/53166984084) is cited separately from the archived metrics in the README. Check Actions for the latest commit before interpreting any test as current.
 
