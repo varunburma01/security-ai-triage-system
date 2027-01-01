@@ -35,3 +35,6 @@ Repeated variants of authored synthetic templates are not independent real event
 
 ## Current test environment
 The first strict dependency-specific attempt failed two checks because FAISS and LangChain are absent; see `initial_strict_test_attempt.txt`. Backend-aware tests now assert the real active backend; use `REQUIRE_FULL_BACKEND=1 python -m unittest -v test_agent test_api` in a fully provisioned environment to require both integrations. Current fallback tests and metrics are separate evidence from the earlier full-backend run.
+
+## Engineering guide
+See [engineering and reproduction guide](ENGINEERING.md) for CI, container usage, and release gates.
