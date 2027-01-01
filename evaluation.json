@@ -1,0 +1,6 @@
+{
+  "test_count": 160,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "category_recall_at_3": 1.0
+}
