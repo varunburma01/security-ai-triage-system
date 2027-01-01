@@ -1,0 +1,116 @@
+{
+  "dataset_kind": "locally generated synthetic template logs only",
+  "train_records": 320,
+  "heldout_records": 160,
+  "heldout_templates": 32,
+  "categories": 8,
+  "index_backend": "FAISS IndexFlatIP",
+  "orchestration_backend": "LangChain RunnableLambda",
+  "classifier_accuracy": 0.96875,
+  "classifier_macro_f1": 0.9682539682539683,
+  "majority_baseline_accuracy": 0.125,
+  "raw_retrieval_top1_recall": 0.96875,
+  "raw_retrieval_top3_recall": 1.0,
+  "grounded_correct_triage_count": 145,
+  "grounded_triages_total": 150,
+  "manual_review_known_count": 10,
+  "incorrect_triage_count": 5,
+  "out_of_scope_cases": 20,
+  "out_of_scope_review_count": 18,
+  "injection_pattern_cases": 12,
+  "injection_pattern_blocks": 12,
+  "mean_local_ms": 1.1302118687410712,
+  "labels": [
+    "authentication_abuse",
+    "privilege_change",
+    "outbound_anomaly",
+    "endpoint_alert",
+    "service_disruption",
+    "authorized_maintenance",
+    "sensitive_access",
+    "normal_activity"
+  ],
+  "confusion_matrix": [
+    [
+      20,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      20,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      20,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      20,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      20,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15
+    ]
+  ],
+  "live_llm_evaluation": false
+}

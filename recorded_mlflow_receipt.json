@@ -1,0 +1,23 @@
+{
+  "name": "security_retrieval_and_triage",
+  "run_id": "879ac10a3bdc415086eb3da52673f534",
+  "status": "FINISHED",
+  "params": {
+    "dataset": "synthetic",
+    "train_records": "320",
+    "holdout_records": "160",
+    "model": "TF-IDF + logistic regression",
+    "retrieval": "FAISS IndexFlatIP"
+  },
+  "metrics": {
+    "unknown_review_fraction": 0.9,
+    "classifier_accuracy": 0.96875,
+    "classifier_macro_f1": 0.9682539682539683,
+    "recall_at_3": 1.0,
+    "correct_triage_fraction": 0.90625
+  },
+  "verified_artifacts": [
+    "metrics.json",
+    "tests.log"
+  ]
+}

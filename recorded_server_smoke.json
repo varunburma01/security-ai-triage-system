@@ -1,0 +1,33 @@
+{
+  "health": {
+    "status": "ready",
+    "retrieval": "FAISS IndexFlatIP",
+    "workflow": "LangChain RunnableLambda"
+  },
+  "example": {
+    "request_id": "c7eb904c-80a5-40b0-b2e7-5c08b2edde6d",
+    "status": "triaged",
+    "category": "authentication_abuse",
+    "confidence": 0.9102864091448317,
+    "evidence_ids": [
+      "authentication_abuse"
+    ],
+    "recommendation": "Review sign-in frequency and account lockout history; ask the identity team to verify suspicious access.",
+    "trace": [
+      "classify",
+      "retrieve",
+      "report"
+    ],
+    "elapsed_ms": 11.073801000293315
+  },
+  "metrics": {
+    "total": 1,
+    "outcomes": {
+      "triaged": 1,
+      "review_required": 0,
+      "blocked": 0,
+      "invalid": 0
+    }
+  },
+  "status": "passed"
+}
