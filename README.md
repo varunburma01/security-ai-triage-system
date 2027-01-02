@@ -41,3 +41,5 @@ See [engineering and reproduction guide](ENGINEERING.md) for CI, container usage
 
 ## Development note
 The initial implementation and evaluation were developed with AI assistance. The CI evidence records software behavior; independent developer reproduction remains a review step.
+
+Personal reproduction and extension tasks: [contribution record](https://github.com/varunburma01/portfolio-project-roadmap/blob/main/CONTRIBUTIONS.md#security-triage).

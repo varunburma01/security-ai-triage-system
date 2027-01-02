@@ -57,4 +57,4 @@ Open http://localhost:8000/docs. Keep the demo local: authentication, distribute
 
 ## Development context
 
-This is an AI-assisted educational prototype. The archived and CI results demonstrate software behavior, not independent authorship or real-world security effectiveness.
+Archived and CI results demonstrate prototype behavior, not real-world security effectiveness. See [project context](README.md#development-note) for development provenance.

@@ -1,6 +1,6 @@
 # Enterprise Security Knowledge Retrieval and AI Triage System
 
-**Status:** New, AI-assisted reconstruction for review; not the original coursework or prior benchmark source. No historical metric is implied.
+**Status:** Separate reconstruction for review; not the original coursework or prior benchmark source. No historical metric is implied.
 
 A local demonstrator for categorizing fictional security events and retrieving defensive response guidance.
 Eight classes, balanced synthetic data, seeded train/test split (160 held-out events).
